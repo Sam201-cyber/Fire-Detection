@@ -1,0 +1,5 @@
+train: C:/Users/sameer kohli/PycharmProjects/dataset2/train/images
+val: C:/Users/sameer kohli/PycharmProjects/dataset2/train/images
+
+nc: 2
+names: ['Fire', 'no_Fire']
